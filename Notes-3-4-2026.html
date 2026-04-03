@@ -1,0 +1,190 @@
+<html>
+        <head><title>Downloaded HTML</title></head>
+        <body>
+            <pre style="white-space: pre-wrap; word-wrap: break-word;"><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adidas Shoes - Puma & Nitro Collection</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 0.5rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .shoes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .shoe-card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 2rem;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .shoe-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .shoe-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 1.5rem;
+        }
+
+        .shoe-name {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: #ffd700;
+        }
+
+        .price {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #00ff88;
+            margin-bottom: 1rem;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+        }
+
+        .currency {
+            font-size: 1.2rem;
+            color: #fff;
+        }
+
+        .description {
+            line-height: 1.6;
+            margin-bottom: 1.5rem;
+            opacity: 0.9;
+        }
+
+        .buy-btn {
+            background: linear-gradient(45deg, #ff6b6b, #ffd93d);
+            color: white;
+            border: none;
+            padding: 1rem 2rem;
+            font-size: 1.1rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        .buy-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px rgba(255,107,107,0.4);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+            opacity: 0.8;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .shoes-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🏃‍♂️ Adidas Shoes</h1>
+        <p class="subtitle">Premium Puma & Nitro Carbon Plate Collection</p>
+    </header>
+
+    <div class="container">
+        <div class="shoes-grid">
+            <!-- Puma Shoe -->
+            <div class="shoe-card">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Puma Running Shoe" class="shoe-image">
+                <h2 class="shoe-name">Puma Velocity Nitro</h2>
+                <div class="price">₹999<span class="currency"> INR</span></div>
+                <p class="description">High-performance Puma running shoe with Nitro foam cushioning. Perfect for daily training and casual wear. Limited time offer!</p>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+
+            <!-- Nitro Carbon Plate Shoe -->
+            <div class="shoe-card">
+                <img src="https://images.unsplash.com/photo-1605348532760-6753d2c43329?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Adidas Nitro Carbon Plate" class="shoe-image">
+                <h2 class="shoe-name">Adidas Adizero Nitro Pro</h2>
+                <div class="price">₹2500<span class="currency"> INR</span></div>
+                <p class="description">Professional racing shoe with revolutionary carbon plate technology and Nitro foam. Designed for speed and performance.</p>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+
+            <!-- Trend Shoe -->
+            <div class="shoe-card">
+                <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Trendy Puma Shoe" class="shoe-image">
+                <h2 class="shoe-name">Puma Trend RS-X</h2>
+                <div class="price">₹999<span class="currency"> INR</span></div>
+                <p class="description">Stylish Puma lifestyle sneaker with bold design and maximum comfort. Perfect for street fashion and everyday style.</p>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Adidas Shoes Collection. Prices in Indian Rupees (₹). All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Simple buy button interaction
+        document.querySelectorAll('.buy-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                alert('🛒 Added to cart! Visit adidas.com for real purchases.');
+            });
+        });
+    </script>
+</body>
+</html></pre>
+        </body>
+    </html>
